@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · TripLoom</title>
+</head>
+<body style="margin:0;padding:0;background:#f0f5f4;color:#183331;font-family:Arial,Helvetica,sans-serif;">
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">{{ intro }}</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f0f5f4;">
+    <tr><td align="center" style="padding:22px 12px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border:1px solid #d4e3df;border-radius:16px;overflow:hidden;">
+        <tr><td bgcolor="{{ header_color }}" style="padding:20px 24px;background:{{ header_color }};border-radius:15px 15px 0 0;">
+          <span style="font-size:25px;line-height:30px;font-weight:700;letter-spacing:-1px;color:#ffffff;">Trip<span style="color:#a9e5d6;">Loom</span></span>
+        </td></tr>
+        <tr><td style="padding:26px 24px 22px;">
+          <h1 style="margin:0 0 18px;font-size:26px;line-height:32px;letter-spacing:-0.6px;color:#173b37;">{{ title }}</h1>
+          <p style="margin:0 0 6px;font-size:15px;line-height:23px;">Xin chào,</p>
+          <p style="margin:0 0 20px;font-size:15px;line-height:23px;">{{ intro }}</p>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{{ panel_color }};border:1px solid {{ panel_border }};border-radius:12px;">
+            <tr><td align="center" style="padding:18px 8px;">
+              <p style="margin:0;font-size:13px;line-height:20px;font-weight:700;color:{{ header_color }};">{{ code_label }}</p>
+              <p dir="ltr" style="margin:6px 0;font-family:Consolas,'Courier New',monospace;font-size:36px;line-height:44px;letter-spacing:4px;font-weight:700;color:{{ header_color }};white-space:nowrap;">{{ code }}</p>
+              <p style="margin:0;font-size:13px;line-height:19px;color:#365d55;">Dùng một lần · Có hiệu lực 2 phút</p>
+            </td></tr>
+          </table>
+          <p style="margin:9px 0 20px;text-align:center;color:#526662;font-size:12px;line-height:18px;">Hết hạn lúc {{ expires }} (giờ Việt Nam)</p>
+          <p style="margin:0;font-size:15px;line-height:23px;">{{ instruction }}</p>
+        </td></tr>
+        <tr><td style="padding:18px 24px;border-top:1px solid #e0e9e6;background:#f8fbfa;border-radius:0 0 15px 15px;color:#425b56;font-size:13px;line-height:20px;">
+          <p style="margin:0 0 5px;"><strong>Chỉ nhập mã trên TripLoom.</strong> Vui lòng giữ mã cho riêng bạn, kể cả khi có người tự xưng là nhân viên hỗ trợ.</p>
+          <p style="margin:0;">{{ unexpected }}</p>
+        </td></tr>
+      </table>
+      <p style="margin:14px 0 0;font-size:12px;line-height:18px;color:#546762;">TripLoom · Thông báo tài khoản tự động</p>
+    </td></tr>
+  </table>
+</body>
+</html>

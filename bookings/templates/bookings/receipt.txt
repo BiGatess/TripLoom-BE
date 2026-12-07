@@ -1,0 +1,16 @@
+{% autoescape off %}Xin chào {{ booking.customer_name }},
+
+TripLoom đã xác nhận thanh toán {{ amount }} lúc {{ confirmed }} (giờ Việt Nam).
+
+Mã đơn: {{ booking.id }}
+Mã thanh toán: {{ payment.code }}
+Dịch vụ: {{ booking.service_name }}
+Địa điểm: {{ booking.destination_name }}
+Ngày sử dụng: {{ hold.service_date|date:"d/m/Y" }}
+Số khách: {{ hold.guest_count }}
+Trạng thái đơn: Đã xác nhận
+
+Đăng nhập TripLoom → Đơn dịch vụ → tìm theo mã đơn.
+Vui lòng dùng tài khoản gắn với địa chỉ email nhận thư này.
+
+TripLoom{% endautoescape %}

@@ -1,0 +1,17 @@
+TripLoom
+{{ title }}
+
+Xin chào,
+
+{{ intro }}
+
+{{ code_label }}: {{ code }}
+Mã dùng một lần, có hiệu lực 2 phút.
+Hết hạn lúc {{ expires }} (giờ Việt Nam).
+
+{{ instruction }}
+
+Chỉ nhập mã trên TripLoom. Vui lòng giữ mã cho riêng bạn, kể cả khi có người tự xưng là nhân viên hỗ trợ.
+{{ unexpected }}
+
+TripLoom · Thông báo tài khoản tự động

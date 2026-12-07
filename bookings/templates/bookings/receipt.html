@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;padding:20px 12px;background:#f3f7f6;font:16px/1.6 Arial,sans-serif;color:#193832">
+<div style="max-width:560px;margin:auto;background:white;border:1px solid #dde8e5;border-radius:14px;overflow:hidden">
+<div style="background:#104e49;color:white;padding:18px 24px;font-size:22px;font-weight:bold">TripLoom</div>
+<div style="padding:20px 24px">
+<h1 style="font-size:23px;margin:0">Đã xác nhận thanh toán</h1>
+<p>Xin chào {{ booking.customer_name }},</p><p>TripLoom đã xác nhận <strong>{{ amount }}</strong> lúc {{ confirmed }} (giờ Việt Nam).</p>
+<div style="background:#edf6f3;padding:14px 16px;border-radius:8px;overflow-wrap:anywhere">
+<strong>{{ booking.service_name }}</strong><br>{{ booking.destination_name }}<br>
+Ngày sử dụng {{ hold.service_date|date:"d/m/Y" }} · {{ hold.guest_count }} khách
+</div><p style="overflow-wrap:anywhere">Mã đơn: <strong>{{ booking.id }}</strong><br>Mã thanh toán: {{ payment.code }}<br>Trạng thái đơn: Đã xác nhận</p>
+<p><strong>Đăng nhập TripLoom → Đơn dịch vụ → tìm theo mã đơn.</strong><br>Vui lòng dùng tài khoản gắn với địa chỉ email nhận thư này.</p>
+</div></div></body></html>

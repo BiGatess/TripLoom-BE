@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.coverage
+
+# Local credentials, database exports and generated files
+*.sql
+*.dump
+*.backup
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+dist/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
